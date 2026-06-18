@@ -19,39 +19,6 @@ This is a simple web application built with React.js that allows users to search
 - GitHub API
 - HTML/CSS
 
-## Getting Started
-
-To run this project locally, follow these steps:
-
-1. Clone this repository to your local machine using:
-   ```
-   git clone https://github.com/your-username/GitHub-Profile-Search-App-Using-React-JS.git
-   ```
-   Replace `your-username` with your GitHub username.
-
-2. Navigate to the project directory:
-   ```
-   cd github-profile-search-app
-   ```
-
-3. Install the dependencies:
-   ```
-   npm install
-   ```
-
-4. Start the development server:
-   ```
-   npm start
-   ```
-
-5. Open your browser and visit `http://localhost:3000` to view the app.
-
 ## Contributing
 
 Contributions are welcome! If you have any ideas then suggest .
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
